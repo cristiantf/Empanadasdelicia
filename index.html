@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Empanaditas Delicias - El sabor tradicional que conquista tu paladar. Empanadas de maíz rellenas de pollo con cola incluida. Emprendimiento de Desarrollo de Software del ISTAE, San Lorenzo, Ecuador.">
+  <title>Empanaditas Delicias | Empanadas de Maíz Rellenas de Pollo</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="img/logo.jpg">
+
+  <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+
+  <!-- =========================================================
+       A. ENCABEZADO (HEADER)
+  ========================================================== -->
+  <header class="sticky-top">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark custom-navbar">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img src="img/logo.jpg" alt="Logotipo oficial de Empanaditas Delicias" class="navbar-logo">
+          <div class="brand-text">
+            <span class="brand-name d-block">Empanaditas Delicias</span>
+            <small class="brand-sub d-none d-sm-block">ISTAE · San Lorenzo</small>
+          </div>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <a href="#pedidos" class="btn btn-cta-nav d-inline-flex align-items-center gap-2">
+            <i class="bi bi-bag-heart-fill"></i>
+            <span class="d-none d-sm-inline">Realizar pedido</span>
+            <span id="navCartBadge" class="badge rounded-pill bg-dark text-warning ms-1">0</span>
+          </a>
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Abrir menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#producto">Nuestro producto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#elaboracion">Elaboración</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pedidos">Pedidos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         B. SECCIÓN PRINCIPAL (HERO)
+    ========================================================== -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-bg-glow"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6 reveal">
+            <div class="hero-badge mb-3">
+              <i class="bi bi-award-fill text-warning me-2"></i>
+              <span>Emprendimiento ISTAE · Desarrollo de Software</span>
+            </div>
+
+            <h1 class="hero-title mb-3">
+              ¡El auténtico sabor de las <span class="text-gradient">empanadas de maíz</span>!
+            </h1>
+
+            <p class="hero-subtitle mb-4">
+              Disfruta nuestras deliciosas empanadas de maíz rellenas de pollo, preparadas artesanalmente y acompañadas de una refrescante cola.
+            </p>
+
+            <!-- Precio Promocional Destacado -->
+            <div class="promo-price-card mb-4">
+              <div class="promo-price-tag">$1,00</div>
+              <div class="promo-price-info">
+                <span class="promo-label d-block">Precio promocional</span>
+                <strong class="promo-detail">Empanada de pollo + cola incluida</strong>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#producto" class="btn btn-outline-light btn-lg hero-btn-secondary">
+                <i class="bi bi-eye me-2"></i>Ver nuestro producto
+              </a>
+              <a href="#pedidos" class="btn btn-primary-gold btn-lg hero-btn-primary">
+                <i class="bi bi-cart-plus-fill me-2"></i>Hacer mi pedido
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="hero-image-wrapper">
+              <img src="img/empanadas-hero.jpg" alt="Empanadas de maíz rellenas de pollo acompañadas de una cola fría" class="img-fluid hero-image">
+              <div class="hero-floating-card">
+                <img src="img/logo.jpg" alt="Logo Empanaditas Delicias" class="floating-logo">
+                <div>
+                  <div class="fw-bold text-dark">100% Artesanal</div>
+                  <small class="text-muted">"El sabor tradicional que conquista tu paladar"</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. SECCIÓN NOSOTROS
+    ========================================================== -->
+    <section id="nosotros" class="section-padding bg-warm-light">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-5 reveal">
+            <div class="about-brand-card text-center">
+              <img src="img/logo.jpg" alt="Logo oficial Empanaditas Delicias" class="about-logo mb-4">
+              <h3 class="fw-bold mb-2">Empanaditas Delicias</h3>
+              <p class="fst-italic text-orange fw-semibold mb-3">"El sabor tradicional que conquista tu paladar"</p>
+              <div class="about-meta-pills">
+                <span><i class="bi bi-mortarboard-fill me-1"></i> ISTAE</span>
+                <span><i class="bi bi-code-slash me-1"></i> Desarrollo de Software</span>
+                <span><i class="bi bi-geo-alt-fill me-1"></i> San Lorenzo, Ecuador</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <span class="section-eyebrow">Sobre nosotros</span>
+            <h2 class="section-title mb-3">Conoce Empanaditas Delicias</h2>
+            <p class="lead-text mb-3">
+              <strong>Empanaditas Delicias</strong> es un emprendimiento gastronómico dedicado a la elaboración y comercialización de empanadas de maíz rellenas de pollo. Nuestro propósito es ofrecer un producto delicioso, fresco, artesanal y económico, acompañado de una cola, brindando una experiencia agradable a nuestros consumidores.
+            </p>
+            <p class="text-muted-custom mb-4">
+              Nacemos como una iniciativa académica de la carrera de <strong>Desarrollo de Software</strong> del <strong>Instituto Superior Tecnológico Alberto Enríquez (ISTAE)</strong> en San Lorenzo, Ecuador, demostrando cómo la tecnología impulsa los negocios locales.
+            </p>
+
+            <!-- Pilares destacados -->
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="feature-pill">
+                  <i class="bi bi-people-fill"></i>
+                  <span>Emprendimiento estudiantil</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pill">
+                  <i class="bi bi-hand-thumbs-up-fill"></i>
+                  <span>Trabajo en equipo</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pill">
+                  <i class="bi bi-fire"></i>
+                  <span>Elaboración artesanal</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="feature-pill">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Ingredientes seleccionados</span>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="feature-pill">
+                  <i class="bi bi-laptop"></i>
+                  <span>Promoción y recepción de pedidos mediante tecnología</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Propuesta de Valor -->
+            <div class="value-prop-box">
+              <div class="d-flex align-items-start gap-3">
+                <div class="value-icon">
+                  <i class="bi bi-stars"></i>
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold text-uppercase mb-1">Nuestra Propuesta de Valor</h4>
+                  <p class="mb-0">
+                    Ofrecer empanadas de maíz elaboradas artesanalmente, con relleno de pollo, ingredientes seleccionados, buena presentación y un precio accesible.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. CATÁLOGO DE PRODUCTOS
+    ========================================================== -->
+    <section id="producto" class="section-padding bg-white">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Catálogo oficial</span>
+          <h2 class="section-title">Nuestros deliciosos productos</h2>
+          <p class="text-muted-custom">
+            Empanadas de maíz elaboradas artesanalmente cada día. Elige tu sabor favorito al mejor precio.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch reveal">
+          <!-- Opción 1: Pollo + Cola Incluida (Promoción destacada) -->
+          <div class="col-lg-4">
+            <article class="catalog-card catalog-card-featured h-100 d-flex flex-column">
+              <div class="catalog-img-box">
+                <img src="img/empanadas-producto.jpg" alt="Empanada de maíz rellena de pollo con cola incluida" class="catalog-img">
+                <span class="catalog-badge-promo">
+                  <i class="bi bi-cup-straw me-1"></i> ¡PROMOCIÓN · COLA INCLUIDA!
+                </span>
+              </div>
+              <div class="catalog-body p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Empanada de pollo + cola incluida</h3>
+                </div>
+                <div class="catalog-price-row mb-3">
+                  <span class="catalog-price">$1,00 <small>USD</small></span>
+                  <span class="badge bg-warning text-dark fw-bold">Incluye 1 bebida de cola</span>
+                </div>
+                <p class="text-muted-custom small mb-3">
+                  Empanada de maíz rellena de pollo, acompañada de una bebida de cola.
+                </p>
+                <ul class="product-features-list small mb-4">
+                  <li><i class="bi bi-check2-circle"></i> Masa artesanal de harina de maíz</li>
+                  <li><i class="bi bi-check2-circle"></i> Relleno de pollo sazonado</li>
+                  <li><i class="bi bi-cup-straw"></i> <strong>Cola incluida en tu compra</strong></li>
+                </ul>
+                <div class="mt-auto d-grid">
+                  <button type="button" class="btn btn-primary-gold btn-add-product" data-product-id="pollo">
+                    <i class="bi bi-bag-plus-fill me-2"></i>Agregar al pedido
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Opción 2: Empanada de Carne -->
+          <div class="col-lg-4">
+            <article class="catalog-card h-100 d-flex flex-column">
+              <div class="catalog-img-box">
+                <img src="img/empanada-carne.jpg" alt="Empanada de maíz rellena de carne sazonada" class="catalog-img">
+                <span class="catalog-badge-std">
+                  <i class="bi bi-star-fill me-1"></i> Clásica
+                </span>
+              </div>
+              <div class="catalog-body p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 fw-bold mb-2">Empanada de carne</h3>
+                <div class="catalog-price-row mb-3">
+                  <span class="catalog-price">$1,00 <small>USD</small></span>
+                </div>
+                <p class="text-muted-custom small mb-3">
+                  Empanada de maíz rellena de carne sazonada.
+                </p>
+                <ul class="product-features-list small mb-4">
+                  <li><i class="bi bi-check2-circle"></i> Masa artesanal de harina de maíz</li>
+                  <li><i class="bi bi-check2-circle"></i> Jugoso relleno de carne sazonada</li>
+                  <li><i class="bi bi-check2-circle"></i> Presentación individual</li>
+                </ul>
+                <div class="mt-auto d-grid">
+                  <button type="button" class="btn btn-primary-gold btn-add-product" data-product-id="carne">
+                    <i class="bi bi-bag-plus-fill me-2"></i>Agregar al pedido
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Opción 3: Empanada de Queso -->
+          <div class="col-lg-4">
+            <article class="catalog-card h-100 d-flex flex-column">
+              <div class="catalog-img-box">
+                <img src="img/empanada-queso.jpg" alt="Empanada de maíz rellena de queso" class="catalog-img">
+                <span class="catalog-badge-std">
+                  <i class="bi bi-heart-fill me-1"></i> Tradicional
+                </span>
+              </div>
+              <div class="catalog-body p-4 d-flex flex-column flex-grow-1">
+                <h3 class="h5 fw-bold mb-2">Empanada de queso</h3>
+                <div class="catalog-price-row mb-3">
+                  <span class="catalog-price">$0,75 <small>USD</small></span>
+                </div>
+                <p class="text-muted-custom small mb-3">
+                  Empanada de maíz rellena de queso.
+                </p>
+                <ul class="product-features-list small mb-4">
+                  <li><i class="bi bi-check2-circle"></i> Masa artesanal de harina de maíz</li>
+                  <li><i class="bi bi-check2-circle"></i> Suave relleno de queso</li>
+                  <li><i class="bi bi-check2-circle"></i> Práctica y económica</li>
+                </ul>
+                <div class="mt-auto d-grid">
+                  <button type="button" class="btn btn-primary-gold btn-add-product" data-product-id="queso">
+                    <i class="bi bi-bag-plus-fill me-2"></i>Agregar al pedido
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. SECCIÓN DE ELABORACIÓN
+    ========================================================== -->
+    <section id="elaboracion" class="section-padding bg-dark-gastro text-white">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow text-warning">Proceso artesanal</span>
+          <h2 class="section-title text-white">Preparadas con dedicación</h2>
+          <p class="text-light opacity-75">
+            Cada empanada pasa por un cuidadoso proceso de elaboración para garantizar un sabor inigualable.
+          </p>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">01</div>
+              <div class="process-icon"><i class="bi bi-basket2-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Selección y compra de ingredientes</h3>
+              <p class="mb-0 opacity-75">Escogemos harina de maíz de calidad, pechuga de pollo fresca y condimentos naturales.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">02</div>
+              <div class="process-icon"><i class="bi bi-fire"></i></div>
+              <h3 class="h5 fw-bold mb-2">Preparación del pollo y el refrito</h3>
+              <p class="mb-0 opacity-75">Cocinamos, desmenuzamos y sazonamos el pollo con un refrito tradicional lleno de sabor.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">03</div>
+              <div class="process-icon"><i class="bi bi-moisture"></i></div>
+              <h3 class="h5 fw-bold mb-2">Elaboración de la masa de maíz</h3>
+              <p class="mb-0 opacity-75">Amasamos la harina de maíz hasta lograr una textura suave, uniforme y fácil de moldear.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">04</div>
+              <div class="process-icon"><i class="bi bi-ui-checks-grid"></i></div>
+              <h3 class="h5 fw-bold mb-2">Relleno y formación de las empanadas</h3>
+              <p class="mb-0 opacity-75">Colocamos la porción ideal de pollo sazonado y damos forma tradicional a cada empanada.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">05</div>
+              <div class="process-icon"><i class="bi bi-brightness-high-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Sellado y cocción</h3>
+              <p class="mb-0 opacity-75">Sellamos cuidadosamente los bordes y cocinamos hasta obtener ese dorado crujiente perfecto.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="process-card">
+              <div class="process-step-num">06</div>
+              <div class="process-icon"><i class="bi bi-box2-heart-fill"></i></div>
+              <h3 class="h5 fw-bold mb-2">Presentación y empaque</h3>
+              <p class="mb-0 opacity-75">Empacamos de forma higiénica y práctica junto a su cola fría para entregar al cliente.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Banner de Higiene -->
+        <div class="hygiene-banner reveal">
+          <div class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+            <div class="hygiene-icon">
+              <i class="bi bi-shield-check"></i>
+            </div>
+            <div>
+              <h4 class="h5 fw-bold text-warning mb-1">Compromiso con la higiene y manipulación segura</h4>
+              <p class="mb-0 opacity-90">
+                Todo nuestro proceso cumple con estrictas normas de limpieza, uso de guantes, gorros, utensilios desinfectados y manipulación adecuada de alimentos para cuidar tu salud.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. SECCIÓN DE PEDIDOS Y VENTAS
+    ========================================================== -->
+    <section id="pedidos" class="section-padding bg-warm-light">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Pedidos en línea</span>
+          <h2 class="section-title">¡Haz tu pedido fácilmente!</h2>
+          <p class="text-muted-custom">
+            Agrega las unidades que desees, completa tus datos y envía tu pedido directamente por WhatsApp.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <!-- Carrito de Compras -->
+          <div class="col-lg-6 reveal">
+            <div class="order-card h-100">
+              <div class="order-card-header d-flex justify-content-between align-items-center">
+                <h3 class="h5 fw-bold mb-0">
+                  <i class="bi bi-cart3 text-orange me-2"></i>Tu Carrito de Compras
+                </h3>
+                <button type="button" id="clearCartBtn" class="btn btn-sm btn-outline-danger d-none">
+                  <i class="bi bi-trash3 me-1"></i>Vaciar
+                </button>
+              </div>
+
+              <div class="p-4">
+                <!-- Selector rápido de las 3 opciones del catálogo -->
+                <div class="cart-quick-grid mb-4">
+                  <div class="cart-product-selector">
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                      <div class="d-flex align-items-center gap-2">
+                        <img src="img/empanadas-producto.jpg" alt="Empanada de pollo + cola" class="cart-thumb">
+                        <div>
+                          <h4 class="h6 fw-bold mb-0">Pollo + cola incluida</h4>
+                          <span class="badge bg-warning text-dark fw-bold">$1,00 USD</span>
+                        </div>
+                      </div>
+                      <button type="button" class="btn btn-primary-gold btn-sm btn-add-product" data-product-id="pollo">
+                        <i class="bi bi-plus-lg"></i> Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="cart-product-selector">
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                      <div class="d-flex align-items-center gap-2">
+                        <img src="img/empanada-carne.jpg" alt="Empanada de carne" class="cart-thumb">
+                        <div>
+                          <h4 class="h6 fw-bold mb-0">Empanada de carne</h4>
+                          <span class="badge bg-dark text-warning fw-bold">$1,00 USD</span>
+                        </div>
+                      </div>
+                      <button type="button" class="btn btn-primary-gold btn-sm btn-add-product" data-product-id="carne">
+                        <i class="bi bi-plus-lg"></i> Agregar
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="cart-product-selector">
+                    <div class="d-flex align-items-center justify-content-between gap-2">
+                      <div class="d-flex align-items-center gap-2">
+                        <img src="img/empanada-queso.jpg" alt="Empanada de queso" class="cart-thumb">
+                        <div>
+                          <h4 class="h6 fw-bold mb-0">Empanada de queso</h4>
+                          <span class="badge bg-dark text-warning fw-bold">$0,75 USD</span>
+                        </div>
+                      </div>
+                      <button type="button" class="btn btn-primary-gold btn-sm btn-add-product" data-product-id="queso">
+                        <i class="bi bi-plus-lg"></i> Agregar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Contenido dinámico del carrito -->
+                <div id="cartItemsContainer">
+                  <!-- Renderizado por JavaScript -->
+                </div>
+
+                <!-- Resumen de Totales -->
+                <div class="cart-summary-box mt-4">
+                  <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">Cantidad total:</span>
+                    <span id="cartTotalQty" class="fw-semibold">0 unidades</span>
+                  </div>
+                  <div class="d-flex justify-content-between mb-2">
+                    <span class="text-muted">Subtotal:</span>
+                    <span id="cartSubtotal" class="fw-semibold">$0,00 USD</span>
+                  </div>
+                  <hr>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="h5 fw-bold mb-0">Total a pagar:</span>
+                    <span id="cartTotal" class="h4 fw-bold text-orange mb-0">$0,00 USD</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario de Pedido -->
+          <div class="col-lg-6 reveal">
+            <div class="order-card">
+              <div class="order-card-header">
+                <h3 class="h5 fw-bold mb-0">
+                  <i class="bi bi-clipboard2-check text-orange me-2"></i>Datos del Pedido
+                </h3>
+              </div>
+
+              <div class="p-4">
+                <form id="orderForm" novalidate>
+                  <div class="mb-3">
+                    <label for="customerName" class="form-label fw-semibold">
+                      Nombre del cliente <span class="text-danger">*</span>
+                    </label>
+                    <input type="text" class="form-control" id="customerName" placeholder="Ej: María Mendoza" required minlength="2">
+                    <div class="invalid-feedback">Por favor, ingresa tu nombre completo.</div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="customerPhone" class="form-label fw-semibold">
+                      Número de contacto <span class="text-danger">*</span>
+                    </label>
+                    <input type="tel" class="form-control" id="customerPhone" placeholder="Ej: 0991234567" required pattern="[0-9+\s\-]{7,15}">
+                    <div class="invalid-feedback">Ingresa un número de contacto válido (mínimo 7 dígitos).</div>
+                  </div>
+
+                  <div class="mb-4">
+                    <label for="orderNotes" class="form-label fw-semibold">Observaciones adicionales</label>
+                    <textarea class="form-control" id="orderNotes" rows="3" placeholder="Ej: Entregar en el patio del ISTAE, sin ají, etc. (Opcional)"></textarea>
+                  </div>
+
+                  <!-- Resumen rápido dentro del formulario -->
+                  <div class="alert alert-warning-custom mb-4">
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                      <span><i class="bi bi-receipt me-2"></i>Resumen del pedido:</span>
+                      <strong id="formSummaryText">0 unidades — Total: $0,00 USD</strong>
+                    </div>
+                    <div id="formItemsBreakdown" class="small text-muted mt-2">
+                      Agrega al menos una empanada desde el catálogo o el carrito.
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-whatsapp btn-lg w-100">
+                    <i class="bi bi-whatsapp me-2"></i>Confirmar pedido por WhatsApp
+                  </button>
+                  <p class="small text-muted text-center mt-2 mb-0">
+                    <i class="bi bi-info-circle me-1"></i>Se generará tu mensaje de pedido listo para enviar por WhatsApp. No se realizan cobros en línea.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. INFORMACIÓN DE LA FERIA GASTRONÓMICA + QR
+    ========================================================== -->
+    <section id="feria" class="section-padding bg-white">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Evento académico</span>
+          <h2 class="section-title">¡Visítanos en nuestra feria gastronómica!</h2>
+          <p class="text-muted-custom">
+            Encuentra toda la información de nuestro stand y accede rápidamente escaneando el código QR.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Tarjetas de información -->
+          <div class="col-lg-8 reveal">
+            <div class="row g-3 h-100">
+              <div class="col-sm-6">
+                <div class="fair-info-card">
+                  <div class="fair-icon"><i class="bi bi-shop"></i></div>
+                  <div>
+                    <small class="text-muted d-block">Emprendimiento</small>
+                    <strong class="fs-6">Empanaditas Delicias</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="fair-info-card">
+                  <div class="fair-icon"><i class="bi bi-building"></i></div>
+                  <div>
+                    <small class="text-muted d-block">Institución y Carrera</small>
+                    <strong class="fs-6">ISTAE · Desarrollo de Software</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="fair-info-card">
+                  <div class="fair-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                  <div>
+                    <small class="text-muted d-block">Ubicación</small>
+                    <strong class="fs-6">San Lorenzo, Ecuador</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="fair-info-card">
+                  <div class="fair-icon"><i class="bi bi-cash-coin"></i></div>
+                  <div>
+                    <small class="text-muted d-block">Formas de pago</small>
+                    <strong class="fs-6">Efectivo <small class="fw-normal text-muted">(y otros medios si están disponibles)</small></strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Campos editables de la feria -->
+              <div class="col-12">
+                <div class="fair-editable-panel">
+                  <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <h3 class="h6 fw-bold mb-0">
+                      <i class="bi bi-calendar-event text-orange me-2"></i>Detalles de la Feria
+                    </h3>
+                    <button type="button" id="toggleEditFairBtn" class="btn btn-sm btn-outline-dark">
+                      <i class="bi bi-pencil-square me-1"></i>Editar datos
+                    </button>
+                  </div>
+
+                  <div class="row g-3" id="fairDisplayMode">
+                    <div class="col-md-4">
+                      <div class="fair-field-box">
+                        <small class="text-muted d-block">Fecha de la feria</small>
+                        <strong id="fairDateDisplay">Por confirmar</strong>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="fair-field-box">
+                        <small class="text-muted d-block">Horario de atención</small>
+                        <strong id="fairHoursDisplay">Por confirmar</strong>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="fair-field-box">
+                        <small class="text-muted d-block">Ubicación del stand</small>
+                        <strong id="fairStandDisplay">Por confirmar</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Formulario oculto para editar los campos de la feria -->
+                  <form id="fairEditForm" class="row g-3 d-none mt-1">
+                    <div class="col-md-4">
+                      <label for="fairDateInput" class="form-label small fw-semibold">Fecha de la feria</label>
+                      <input type="text" class="form-control form-control-sm" id="fairDateInput" placeholder="Ej: 15 de diciembre de 2026">
+                    </div>
+                    <div class="col-md-4">
+                      <label for="fairHoursInput" class="form-label small fw-semibold">Horario de atención</label>
+                      <input type="text" class="form-control form-control-sm" id="fairHoursInput" placeholder="Ej: 08:30 a 14:00">
+                    </div>
+                    <div class="col-md-4">
+                      <label for="fairStandInput" class="form-label small fw-semibold">Ubicación del stand</label>
+                      <input type="text" class="form-control form-control-sm" id="fairStandInput" placeholder="Ej: Stand #4 - Patio Central">
+                    </div>
+                    <div class="col-12 d-flex justify-content-end gap-2">
+                      <button type="button" id="cancelEditFairBtn" class="btn btn-sm btn-light">Cancelar</button>
+                      <button type="submit" class="btn btn-sm btn-primary-gold">Guardar cambios</button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Código QR para la Feria -->
+          <div class="col-lg-4 reveal">
+            <div class="qr-card text-center h-100 d-flex flex-column justify-content-center align-items-center">
+              <span class="badge bg-warning text-dark mb-2">Acceso rápido en la feria</span>
+              <h3 class="h5 fw-bold mb-2">Escanea nuestro Código QR</h3>
+              <p class="small text-muted mb-3">
+                Comparte o escanea para abrir la página de pedidos desde cualquier celular.
+              </p>
+              <div id="qrcodeContainer" class="qr-box mb-3" aria-label="Código QR de Empanaditas Delicias"></div>
+              <button type="button" id="downloadQrBtn" class="btn btn-sm btn-outline-dark">
+                <i class="bi bi-download me-1"></i>Descargar QR
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. SECCIÓN DE CONTACTO
+    ========================================================== -->
+    <section id="contacto" class="section-padding bg-warm-light">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Atención al cliente</span>
+          <h2 class="section-title">¡Estamos para atenderte!</h2>
+          <p class="text-muted-custom">
+            ¿Tienes preguntas sobre nuestros pedidos o la feria gastronómica? Escríbenos con gusto.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5 reveal">
+            <div class="contact-info-card h-100">
+              <h3 class="h5 fw-bold mb-4">Información del Emprendimiento</h3>
+
+              <div class="contact-item mb-3">
+                <i class="bi bi-shop-window"></i>
+                <div>
+                  <strong>Empanaditas Delicias</strong>
+                  <span class="d-block small text-muted">Emprendimiento estudiantil gastronómico</span>
+                </div>
+              </div>
+
+              <div class="contact-item mb-3">
+                <i class="bi bi-mortarboard"></i>
+                <div>
+                  <strong>Instituto Superior Tecnológico Alberto Enríquez</strong>
+                  <span class="d-block small text-muted">Carrera de Desarrollo de Software</span>
+                </div>
+              </div>
+
+              <div class="contact-item mb-4">
+                <i class="bi bi-geo-alt"></i>
+                <div>
+                  <strong>San Lorenzo – Ecuador</strong>
+                  <span class="d-block small text-muted">Feria Gastronómica Institucional</span>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2 mb-4">
+                <button type="button" id="directWhatsappBtn" class="btn btn-whatsapp btn-lg">
+                  <i class="bi bi-whatsapp me-2"></i>Contactar por WhatsApp
+                </button>
+              </div>
+
+              <!-- Redes Sociales (solo se muestran si están configuradas) -->
+              <div id="socialLinksContainer" class="pt-3 border-top">
+                <p class="small text-muted mb-2">Redes sociales:</p>
+                <div id="socialLinksList" class="d-flex flex-wrap gap-2">
+                  <!-- Renderizado por JS según configuración -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="order-card h-100">
+              <div class="order-card-header">
+                <h3 class="h5 fw-bold mb-0">
+                  <i class="bi bi-envelope-paper-fill text-orange me-2"></i>Formulario de Contacto
+                </h3>
+              </div>
+              <div class="p-4">
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="contactName" class="form-label fw-semibold">Tu nombre <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="contactName" placeholder="Nombre y apellido" required minlength="2">
+                      <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="contactPhone" class="form-label fw-semibold">Teléfono o correo <span class="text-danger">*</span></label>
+                      <input type="text" class="form-control" id="contactPhone" placeholder="Ej: 099... o correo@..." required minlength="5">
+                      <div class="invalid-feedback">Ingresa un medio de contacto válido.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="contactMessage" class="form-label fw-semibold">Mensaje <span class="text-danger">*</span></label>
+                      <textarea class="form-control" id="contactMessage" rows="4" placeholder="Escribe tu consulta o comentario..." required minlength="5"></textarea>
+                      <div class="invalid-feedback">Por favor, escribe un mensaje de al menos 5 caracteres.</div>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" class="btn btn-primary-gold btn-lg w-100">
+                        <i class="bi bi-send-fill me-2"></i>Enviar mensaje
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         I. SECCIÓN DEL EQUIPO
+    ========================================================== -->
+    <section id="equipo" class="section-padding bg-white">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5 reveal">
+          <span class="section-eyebrow">Talento ISTAE</span>
+          <h2 class="section-title">Detrás de Empanaditas Delicias</h2>
+          <p class="text-muted-custom">
+            Estudiantes de la carrera de <strong>Desarrollo de Software</strong> comprometidos con la innovación y el sabor tradicional.
+          </p>
+        </div>
+
+        <div class="row g-3 justify-content-center mb-4">
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">AC</div>
+              <h3 class="h6 fw-bold mb-1">Anny Canche</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">NQ</div>
+              <h3 class="h6 fw-bold mb-1">Natalia Quintero</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">RR</div>
+              <h3 class="h6 fw-bold mb-1">Romina Requene</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">MC</div>
+              <h3 class="h6 fw-bold mb-1">Mady Colobón</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">DV</div>
+              <h3 class="h6 fw-bold mb-1">Daniela Valencia</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">DC</div>
+              <h3 class="h6 fw-bold mb-1">Darwin Cabezas</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3 reveal">
+            <div class="team-card">
+              <div class="team-avatar">JT</div>
+              <h3 class="h6 fw-bold mb-1">Jaider Tapuyo</h3>
+              <span class="team-role">Desarrollo de Software</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Docente responsable -->
+        <div class="row justify-content-center reveal">
+          <div class="col-md-6 col-lg-5">
+            <div class="advisor-card text-center">
+              <span class="badge bg-dark text-warning mb-2">Docente responsable</span>
+              <h3 class="h5 fw-bold mb-1">Ana Solís</h3>
+              <p class="small text-muted mb-0">Instituto Superior Tecnológico Alberto Enríquez (ISTAE)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       J. PIE DE PÁGINA (FOOTER)
+  ========================================================== -->
+  <footer class="footer-section text-white">
+    <div class="container">
+      <div class="row gy-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="img/logo.jpg" alt="Logo Empanaditas Delicias" class="footer-logo">
+            <div>
+              <h3 class="h5 fw-bold mb-0 text-warning">Empanaditas Delicias</h3>
+              <small class="fst-italic opacity-75">"El sabor tradicional que conquista tu paladar"</small>
+            </div>
+          </div>
+          <p class="small opacity-75 mb-0">
+            Carrera de Desarrollo de Software<br>
+            Instituto Superior Tecnológico Alberto Enríquez<br>
+            San Lorenzo – Ecuador
+          </p>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 fw-bold text-warning text-uppercase mb-3">Navegación</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#producto">Nuestro producto</a></li>
+            <li><a href="#elaboracion">Elaboración</a></li>
+            <li><a href="#pedidos">Pedidos</a></li>
+            <li><a href="#feria">Feria Gastronómica</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <h4 class="h6 fw-bold text-warning text-uppercase mb-3">Contacto e Información</h4>
+          <ul class="list-unstyled small opacity-75 d-grid gap-2">
+            <li><i class="bi bi-geo-alt-fill text-warning me-2"></i>San Lorenzo – Ecuador</li>
+            <li><i class="bi bi-building text-warning me-2"></i>ISTAE · Desarrollo de Software</li>
+            <li><i class="bi bi-tag-fill text-warning me-2"></i>Pollo + cola $1,00 · Carne $1,00 · Queso $0,75</li>
+          </ul>
+          <a href="#pedidos" class="btn btn-primary-gold btn-sm mt-2">
+            <i class="bi bi-bag-heart-fill me-1"></i>Realizar pedido
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center pt-4 small opacity-75">
+        <p class="mb-0">© 2026 Empanaditas Delicias. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contenedor de Notificaciones Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <!-- Modal de Confirmación / Vista previa de mensaje WhatsApp -->
+  <div class="modal fade" id="orderConfirmModal" tabindex="-1" aria-labelledby="orderConfirmModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title fw-bold" id="orderConfirmModalLabel">
+            <i class="bi bi-whatsapp text-success me-2"></i>Pedido listo para WhatsApp
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted mb-2">
+            Se ha generado el siguiente resumen de tu pedido. Haz clic en el botón para abrir WhatsApp y enviarlo:
+          </p>
+          <pre id="whatsappMessagePreview" class="whatsapp-preview-box"></pre>
+          <div id="whatsappConfigAlert" class="alert alert-warning small d-none mb-0">
+            <i class="bi bi-exclamation-triangle-fill me-1"></i>
+            <strong>Nota de configuración:</strong> El número oficial de WhatsApp aún no está configurado en <code>js/app.js</code>. Al continuar se abrirá WhatsApp para que selecciones el contacto, o puedes copiar el mensaje.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="copyOrderMsgBtn" class="btn btn-outline-secondary btn-sm">
+            <i class="bi bi-clipboard me-1"></i>Copiar mensaje
+          </button>
+          <a id="openWhatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <i class="bi bi-whatsapp me-1"></i>Enviar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- QRCode.js para el código QR de la feria -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+  <!-- App Script -->
+  <script src="js/app.js"></script>
+</body>
+</html>

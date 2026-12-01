@@ -1,0 +1,858 @@
+/* ==========================================================================
+   EMPANADITAS DELICIAS - Estilos Personalizados
+   Paleta: Amarillo Dorado, Naranja, Negro y Blanco
+   ========================================================================== */
+
+:root {
+  --gold: #F5B700;
+  --gold-bright: #FFC82C;
+  --orange: #F97316;
+  --orange-deep: #EA580C;
+  --black: #121212;
+  --dark-surface: #1C1917;
+  --white: #FFFFFF;
+  --warm-bg: #FFFDF7;
+  --warm-card: #FFF8EB;
+  --text-main: #1F2937;
+  --text-muted: #57534E;
+  --border-soft: rgba(245, 183, 0, 0.25);
+  --shadow-sm: 0 6px 20px rgba(18, 18, 18, 0.06);
+  --shadow-md: 0 14px 36px rgba(18, 18, 18, 0.10);
+  --shadow-lg: 0 24px 50px rgba(18, 18, 18, 0.16);
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Base y Tipografía */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  background-color: var(--white);
+  overflow-x: hidden;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, .brand-name, .promo-price-tag, .product-price {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.max-w-700 {
+  max-width: 700px;
+}
+
+.section-padding {
+  padding: 5.5rem 0;
+}
+
+.bg-warm-light {
+  background-color: var(--warm-bg);
+}
+
+.bg-dark-gastro {
+  background: linear-gradient(160deg, var(--black) 0%, #231812 100%);
+}
+
+.text-orange {
+  color: var(--orange-deep);
+}
+
+.text-muted-custom {
+  color: var(--text-muted);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--gold-bright), var(--orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--orange-deep);
+  background: rgba(249, 115, 22, 0.1);
+  padding: 0.35rem 0.9rem;
+  border-radius: 50px;
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  font-weight: 800;
+  color: var(--black);
+  margin-bottom: 0.75rem;
+}
+
+/* Botones */
+.btn-primary-gold {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--orange) 100%);
+  color: var(--black);
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.28);
+  transition: var(--transition);
+}
+
+.btn-primary-gold:hover,
+.btn-primary-gold:focus {
+  background: linear-gradient(135deg, var(--gold-bright) 0%, var(--orange-deep) 100%);
+  color: var(--black);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(249, 115, 22, 0.38);
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: var(--white);
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+  transition: var(--transition);
+}
+
+.btn-whatsapp:hover,
+.btn-whatsapp:focus {
+  background: linear-gradient(135deg, #2be06e 0%, #0f766a 100%);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.36);
+}
+
+/* ==========================================================================
+   A. ENCABEZADO (NAVBAR)
+   ========================================================================== */
+.custom-navbar {
+  background-color: rgba(18, 18, 18, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(245, 183, 0, 0.25);
+  padding: 0.65rem 0;
+  transition: var(--transition);
+}
+
+.navbar-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  background: var(--white);
+}
+
+.brand-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  line-height: 1.1;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.custom-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: var(--gold-bright);
+  background-color: rgba(245, 183, 0, 0.1);
+}
+
+.btn-cta-nav {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--orange) 100%);
+  color: var(--black);
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 50px;
+  padding: 0.5rem 1.05rem;
+  border: none;
+  transition: var(--transition);
+}
+
+.btn-cta-nav:hover {
+  transform: translateY(-2px);
+  color: var(--black);
+  box-shadow: 0 6px 18px rgba(245, 183, 0, 0.35);
+}
+
+/* ==========================================================================
+   B. SECCIÓN HERO
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  background: radial-gradient(circle at top right, #2e1d0f 0%, var(--black) 60%);
+  color: var(--white);
+  padding: 4.5rem 0 5.5rem;
+  overflow: hidden;
+}
+
+.hero-bg-glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(245, 183, 0, 0.18) 0%, rgba(249, 115, 22, 0.05) 55%, transparent 75%);
+  top: -120px;
+  right: -120px;
+  pointer-events: none;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(245, 183, 0, 0.35);
+  color: var(--white);
+  padding: 0.45rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.hero-subtitle {
+  font-size: 1.12rem;
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 560px;
+}
+
+.promo-price-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1.35rem;
+  backdrop-filter: blur(8px);
+}
+
+.promo-price-tag {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+.promo-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.promo-detail {
+  font-size: 1rem;
+  color: var(--white);
+}
+
+.hero-btn-secondary {
+  border-radius: 12px;
+  font-weight: 600;
+  border-width: 2px;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 10px;
+  background: linear-gradient(135deg, rgba(245, 183, 0, 0.55), rgba(249, 115, 22, 0.4));
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-image {
+  border-radius: calc(var(--radius-lg) - 6px);
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  right: 22px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  box-shadow: var(--shadow-md);
+}
+
+.floating-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   C. SECCIÓN NOSOTROS
+   ========================================================================== */
+.about-brand-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-soft);
+}
+
+.about-logo {
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.about-meta-pills span {
+  background: var(--warm-card);
+  color: var(--black);
+  border: 1px solid var(--border-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 50px;
+}
+
+.lead-text {
+  font-size: 1.07rem;
+  color: var(--text-main);
+}
+
+.feature-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(18, 18, 18, 0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.feature-pill i {
+  color: var(--orange-deep);
+  font-size: 1.2rem;
+}
+
+.value-prop-box {
+  background: linear-gradient(135deg, var(--black) 0%, #261b12 100%);
+  color: var(--white);
+  padding: 1.4rem 1.6rem;
+  border-radius: var(--radius-md);
+  border-left: 5px solid var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.value-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(245, 183, 0, 0.16);
+  color: var(--gold-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   D. CATÁLOGO DE PRODUCTOS (3 OPCIONES)
+   ========================================================================== */
+.catalog-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1.5px solid rgba(18, 18, 18, 0.08);
+  transition: var(--transition);
+}
+
+.catalog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.catalog-card-featured {
+  border: 2px solid var(--gold);
+  box-shadow: 0 18px 40px rgba(245, 183, 0, 0.2);
+}
+
+.catalog-img-box {
+  position: relative;
+  height: 230px;
+  background: var(--warm-card);
+  overflow: hidden;
+}
+
+.catalog-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.catalog-card:hover .catalog-img {
+  transform: scale(1.04);
+}
+
+.catalog-badge-promo {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--orange) 100%);
+  color: var(--black);
+  font-weight: 800;
+  font-size: 0.76rem;
+  letter-spacing: 0.03em;
+  padding: 0.4rem 0.85rem;
+  border-radius: 50px;
+  box-shadow: var(--shadow-sm);
+}
+
+.catalog-badge-std {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--black);
+  color: var(--gold-bright);
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+  box-shadow: var(--shadow-sm);
+}
+
+.catalog-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.catalog-price {
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--orange-deep);
+  line-height: 1;
+}
+
+.catalog-price small {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.cart-quick-grid {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.product-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.product-features-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.product-features-list i {
+  color: var(--orange-deep);
+  font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   E. SECCIÓN DE ELABORACIÓN
+   ========================================================================== */
+.process-card {
+  position: relative;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(245, 183, 0, 0.2);
+  border-radius: var(--radius-md);
+  padding: 1.85rem 1.5rem;
+  transition: var(--transition);
+}
+
+.process-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.09);
+  border-color: var(--gold);
+}
+
+.process-step-num {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: rgba(245, 183, 0, 0.22);
+  line-height: 1;
+}
+
+.process-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--orange) 100%);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  margin-bottom: 1.1rem;
+}
+
+.hygiene-banner {
+  background: rgba(245, 183, 0, 0.1);
+  border: 1.5px solid rgba(245, 183, 0, 0.45);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 2rem;
+}
+
+.hygiene-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   F. SECCIÓN DE PEDIDOS Y VENTAS
+   ========================================================================== */
+.order-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-soft);
+  overflow: hidden;
+}
+
+.order-card-header {
+  background: var(--warm-card);
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.cart-product-selector {
+  background: var(--warm-bg);
+  border: 1px dashed rgba(249, 115, 22, 0.4);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+}
+
+.cart-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cart-item-row {
+  background: var(--white);
+  border: 1px solid rgba(18, 18, 18, 0.09);
+  border-radius: 14px;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cart-empty-state {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--warm-bg);
+  border-radius: 14px;
+  color: var(--text-muted);
+}
+
+.cart-summary-box {
+  background: var(--warm-card);
+  border-radius: 14px;
+  padding: 1.25rem;
+  border: 1px solid var(--border-soft);
+}
+
+.alert-warning-custom {
+  background-color: var(--warm-card);
+  border: 1px solid var(--gold);
+  color: var(--black);
+  border-radius: 12px;
+}
+
+/* ==========================================================================
+   G. FERIA GASTRONÓMICA + QR
+   ========================================================================== */
+.fair-info-card {
+  background: var(--warm-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 100%;
+  box-shadow: var(--shadow-sm);
+}
+
+.fair-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--orange) 100%);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.fair-editable-panel {
+  background: var(--white);
+  border: 1.5px dashed rgba(249, 115, 22, 0.4);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.fair-field-box {
+  background: var(--warm-bg);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+
+.qr-card {
+  background: var(--warm-card);
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.qr-box {
+  background: var(--white);
+  padding: 12px;
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ==========================================================================
+   H. CONTACTO
+   ========================================================================== */
+.contact-info-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-soft);
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.contact-item i {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--warm-card);
+  color: var(--orange-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   I. EQUIPO
+   ========================================================================== */
+.team-card {
+  background: var(--warm-bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  height: 100%;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--orange);
+  box-shadow: var(--shadow-md);
+}
+
+.team-avatar {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 0.9rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--black) 0%, #3a2614 100%);
+  color: var(--gold-bright);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--gold);
+}
+
+.team-role {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--orange-deep);
+  background: rgba(249, 115, 22, 0.1);
+  padding: 0.22rem 0.65rem;
+  border-radius: 50px;
+}
+
+.advisor-card {
+  background: var(--warm-card);
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ==========================================================================
+   J. PIE DE PÁGINA (FOOTER)
+   ========================================================================== */
+.footer-section {
+  background-color: var(--black);
+  padding: 4rem 0 2rem;
+  border-top: 3px solid var(--gold);
+}
+
+.footer-logo {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 1rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: var(--transition);
+}
+
+.footer-links a:hover {
+  color: var(--gold-bright);
+  padding-left: 4px;
+}
+
+/* ==========================================================================
+   MODAL WHATSAPP & ANIMACIONES AL DESPLAZARSE
+   ========================================================================== */
+.whatsapp-preview-box {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 1rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  border: 1px solid #e5e7eb;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 767.98px) {
+  .section-padding {
+    padding: 4rem 0;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+
+  .product-img-box,
+  .product-img {
+    min-height: 260px;
+  }
+}
