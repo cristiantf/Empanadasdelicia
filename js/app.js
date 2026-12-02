@@ -35,8 +35,8 @@ const CONFIG = {
     }
   },
   FAIR_DEFAULTS: {
-    date: 'Por confirmar',
-    hours: 'Por confirmar',
+    date: 'Jueves 3 de diciembre de 2026',
+    hours: 'Desde las 2:00 p. m.',
     stand: 'Por confirmar'
   },
   // Agrega redes sociales reales aquí cuando estén disponibles:
