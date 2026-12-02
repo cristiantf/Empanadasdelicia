@@ -856,3 +856,27 @@ h1, h2, h3, h4, h5, .brand-name, .promo-price-tag, .product-price {
     min-height: 260px;
   }
 }
+
+/* ===== Pago con Deuna ===== */
+.deuna-card {
+  background: #452B54;
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+}
+.deuna-qr {
+  max-width: 280px;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+.deuna-badge {
+  background: #6CC3A0;
+  color: #1F1A2E;
+}
+.deuna-steps {
+  padding-left: 1.2rem;
+}
+.deuna-steps li {
+  margin-bottom: 0.4rem;
+}

@@ -546,6 +546,15 @@
                     <textarea class="form-control" id="orderNotes" rows="3" placeholder="Ej: Entregar en el patio del ISTAE, sin ají, etc. (Opcional)"></textarea>
                   </div>
 
+                  <div class="mb-4">
+                    <label for="paymentMethod" class="form-label fw-semibold">Forma de pago</label>
+                    <select class="form-select" id="paymentMethod">
+                      <option value="Deuna (QR)">Deuna – pago con QR</option>
+                      <option value="Efectivo">Efectivo al recibir</option>
+                    </select>
+                    <div class="form-text"><a href="#pago-deuna">Ver el QR de Deuna</a> y envía el comprobante por WhatsApp.</div>
+                  </div>
+
                   <!-- Resumen rápido dentro del formulario -->
                   <div class="alert alert-warning-custom mb-4">
                     <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
@@ -561,9 +570,33 @@
                     <i class="bi bi-whatsapp me-2"></i>Confirmar pedido por WhatsApp
                   </button>
                   <p class="small text-muted text-center mt-2 mb-0">
-                    <i class="bi bi-info-circle me-1"></i>Se generará tu mensaje de pedido listo para enviar por WhatsApp. No se realizan cobros en línea.
+                    <i class="bi bi-info-circle me-1"></i>Se generará tu mensaje de pedido listo para enviar por WhatsApp. Puedes pagar con Deuna o en efectivo.
                   </p>
                 </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pago con Deuna -->
+        <div id="pago-deuna" class="row justify-content-center mt-4 reveal">
+          <div class="col-lg-10">
+            <div class="deuna-card">
+              <div class="row g-4 align-items-center">
+                <div class="col-md-5 text-center">
+                  <img src="img/qr-deuna.png" alt="Código QR de pago Deuna a nombre de Anny Liseth" class="deuna-qr img-fluid">
+                </div>
+                <div class="col-md-7">
+                  <span class="badge deuna-badge mb-2">Pago sin efectivo</span>
+                  <h3 class="h4 fw-bold mb-3">Paga con Deuna</h3>
+                  <ol class="deuna-steps mb-3">
+                    <li>Abre la app <strong>Deuna</strong> (o la de tu banco compatible).</li>
+                    <li>Escanea este código QR.</li>
+                    <li>Ingresa el <strong>total de tu pedido</strong> y confirma el pago.</li>
+                    <li>Envía la <strong>captura del comprobante</strong> por WhatsApp junto con tu pedido.</li>
+                  </ol>
+                  <p class="small mb-0 opacity-75"><i class="bi bi-person-check me-1"></i>Beneficiaria: <strong>Anny Liseth</strong></p>
+                </div>
               </div>
             </div>
           </div>

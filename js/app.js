@@ -316,6 +316,9 @@ function initOrderSystem() {
     const phone = dom.customerPhone.value.trim();
     const total = formatUSD(totalAmount);
     const notes = dom.orderNotes.value.trim() || 'Ninguna';
+    const paymentSelect = document.getElementById('paymentMethod');
+    const payment = paymentSelect ? paymentSelect.value : 'Efectivo';
+    const paymentNote = payment.startsWith('Deuna') ? ' (adjunto comprobante)' : '';
 
     const itemsLines = items.map((item) => {
       const colaInfo = item.id === 'pollo' ? ' [Incluye 1 cola por unidad]' : '';
@@ -331,6 +334,7 @@ function initOrderSystem() {
       ...itemsLines,
       `*Total de unidades:* ${totalQty}`,
       `*Total a pagar:* ${total}`,
+      `*Forma de pago:* ${payment}${paymentNote}`,
       `*Observaciones:* ${notes}`,
       '----------------------------------',
       'Enviado desde la web oficial · ISTAE San Lorenzo'
